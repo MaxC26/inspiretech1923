@@ -45,6 +45,18 @@ const TrabajaConNosotros = () => {
                   Brindamos soporte especializado para el funcionamiento óptimo.
                 </p>
               </div>
+
+              <div
+                className='bg-gray-900 p-4 rounded-lg border border-teal-500/20 border-card transform hover:scale-105 transition-all duration-300 hover:shadow-teal-900/20 shadow-lg hover:border-teal-500/50'
+                data-aos='fade-up'
+              >
+                <h3 className='font-semibold text-teal-400 mb-2'>
+                  Outsourcing & Headhunting
+                </h3>
+                <p className='text-gray-400 text-sm'>
+                  Encontramos el talento que tu empresa necesita.
+                </p>
+              </div>
             </div>
           </div>
           <div className='md:w-1/2 order-1 md:order-2' data-aos='fade-left'>
