@@ -1,7 +1,13 @@
 import { useState, useEffect } from 'react'
 
 const TypewriterEffect = () => {
-  const services = ['Consultorías', 'Desarrollo de Apps', 'Soporte Técnico']
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const services = [
+    'Consultorías',
+    'Desarrollo de Apps',
+    'Soporte Técnico',
+    'Outsourcing & Headhunting',
+  ]
   const [displayText, setDisplayText] = useState('')
   const [serviceIndex, setServiceIndex] = useState(0)
   const [isDeleting, setIsDeleting] = useState(false)
@@ -34,11 +40,6 @@ const TypewriterEffect = () => {
 
     return () => clearTimeout(typingInterval)
   }, [displayText, serviceIndex, isDeleting, services])
-
-  const longestService = services.reduce(
-    (longest, current) => (current.length > longest.length ? current : longest),
-    ''
-  )
 
   return (
     <div className='inline-block'>

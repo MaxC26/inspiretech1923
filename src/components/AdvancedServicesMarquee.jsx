@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import Marquee from 'react-fast-marquee'
 import {
   Activity,
@@ -30,7 +31,31 @@ const ServiceCard = ({ icon: Icon, title }) => {
   )
 }
 
+const MOBILE_MEDIA_QUERY = '(max-width: 639px)'
+
 const AdvancedServicesMarquee = () => {
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' ? window.matchMedia(MOBILE_MEDIA_QUERY).matches : false
+  )
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(MOBILE_MEDIA_QUERY)
+    const handleChange = (event) => {
+      setIsMobile(event.matches)
+    }
+
+    setIsMobile(mediaQuery.matches)
+
+    if (mediaQuery.addEventListener) {
+      mediaQuery.addEventListener('change', handleChange)
+      return () => mediaQuery.removeEventListener('change', handleChange)
+    }
+
+    mediaQuery.addListener(handleChange)
+    return () => mediaQuery.removeListener(handleChange)
+  }, [])
+
+  const gradientWidth = isMobile ? 48 : 200
   const serviceCards1 = [
     { icon: Wrench, title: 'Consultoría tecnológica y automatización' },
     { icon: Search, title: 'Análisis y diagnóstico tecnológico' },
@@ -54,7 +79,12 @@ const AdvancedServicesMarquee = () => {
   return (
     <section className='w-full py-12 overflow-hidden bg-[#1e2938] relative'>
       <div className='relative max-w-6xl mx-auto' data-aos='fade-up'>
-        <Marquee gradient={true} speed={30} gradientColor={'#1e2938'} gradientWidth={200}>
+        <Marquee
+          gradient={true}
+          speed={30}
+          gradientColor={'#1e2938'}
+          gradientWidth={gradientWidth}
+        >
           {serviceCards1.map((service, index) => (
             <ServiceCard
               key={`service1-${index}`}
@@ -70,7 +100,7 @@ const AdvancedServicesMarquee = () => {
           gradient={true}
           speed={30}
           gradientColor={'#1e2938'}
-          gradientWidth={200}
+          gradientWidth={gradientWidth}
           direction='right'
         >
           {serviceCards2.map((service, index) => (

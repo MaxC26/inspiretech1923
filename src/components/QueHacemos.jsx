@@ -24,7 +24,8 @@ const QueHacemos = () => {
               >
                 <h3 className='font-semibold text-teal-400 mb-2'>Consultorías</h3>
                 <p className='text-gray-400 text-sm'>
-                  Optimizamos procesos y ayudamos a tomar decisiones estratégicas.
+                  Diseñamos estrategias, optimizamos procesos e implementamos la
+                  transformación digital para maximizar el valor de tu negocio.
                 </p>
               </div>
               <div
@@ -33,7 +34,8 @@ const QueHacemos = () => {
               >
                 <h3 className='font-semibold text-teal-400 mb-2'>Desarrollo de Apps</h3>
                 <p className='text-gray-400 text-sm'>
-                  Creamos plataformas digitales a medida para mejorar la productividad.
+                  Creamos soluciones digitales a medida, automatizamos procesos e
+                  integramos plataformas para potenciar la eficiencia de tu organización.
                 </p>
               </div>
               <div
@@ -42,7 +44,22 @@ const QueHacemos = () => {
               >
                 <h3 className='font-semibold text-teal-400 mb-2'>Soporte Técnico</h3>
                 <p className='text-gray-400 text-sm'>
-                  Brindamos soporte especializado para el funcionamiento óptimo.
+                  Gestionamos y brindamos soporte especiallizado a tus plataformas
+                  tecnolódicas, fortaleciendo su estabilidad, seguridad y continuidad
+                  operativa.
+                </p>
+              </div>
+              <div
+                className='bg-gray-900 p-4 rounded-lg border border-teal-500/20 border-card transform hover:scale-105 transition-all duration-300 hover:shadow-teal-900/20 shadow-lg hover:border-teal-500/50'
+                data-aos='fade-up'
+              >
+                <h3 className='font-semibold text-teal-400 mb-2'>
+                  Outsourcing & Headhunting
+                </h3>
+                <p className='text-gray-400 text-sm'>
+                  Conectamos empresas son talento especializado mediante soluciones de
+                  outsourcing, reclutamiento y búsqueda de perfiles profesionales y
+                  ejecutivos.
                 </p>
               </div>
             </div>
@@ -63,3 +80,4 @@ const QueHacemos = () => {
 }
 
 export default QueHacemos
+
