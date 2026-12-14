@@ -35,7 +35,7 @@ const Contacto = () => {
                       href='tel:+50388888888'
                       className='hover:text-teal-300 group-hover:underline'
                     >
-                      (+503) 88888 8888
+                      (+503) 7110 3335
                     </a>
                   </p>
                 </div>
