@@ -32,7 +32,7 @@ const NuestroEquipo = () => {
                 className='bg-gray-800 p-6 rounded-lg border border-teal-500/20 border-card transform transition-all duration-300 shadow-lg'
                 data-aos='fade-up'
               >
-                <Users className='h-10 w-10 text-teal-400 mb-4' />
+                <Users className='w-6 h-6 text-teal-400 mb-2' aria-hidden='true' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
                   Experiencia Multidisciplinaria
                 </h3>
@@ -45,7 +45,7 @@ const NuestroEquipo = () => {
                 className='bg-gray-800 p-6 rounded-lg border border-teal-500/20 border-card transform transition-all duration-300 shadow-lg'
                 data-aos='fade-up'
               >
-                <Code className='h-10 w-10 text-teal-400 mb-4' />
+                <Code className='w-6 h-6 text-teal-400 mb-2' aria-hidden='true' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
                   Especialización Tecnológica
                 </h3>
@@ -58,7 +58,7 @@ const NuestroEquipo = () => {
                 className='bg-gray-800 p-6 rounded-lg border border-teal-500/20 border-card transform transition-all duration-300 shadow-lg'
                 data-aos='fade-up'
               >
-                <Server className='h-10 w-10 text-teal-400 mb-4' />
+                <Server className='w-6 h-6 text-teal-400 mb-2' aria-hidden='true' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
                   Gestión y Desarrollo de Talento
                 </h3>
@@ -71,7 +71,7 @@ const NuestroEquipo = () => {
                 className='bg-gray-800 p-6 rounded-lg border border-teal-500/20 border-card transform transition-all duration-300 shadow-lg'
                 data-aos='fade-up'
               >
-                <HeartHandshake className='h-10 w-10 text-teal-400 mb-4' />
+                <HeartHandshake className='w-6 h-6 text-teal-400 mb-2' aria-hidden='true' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
                   Compromiso con el Cliente
                 </h3>
