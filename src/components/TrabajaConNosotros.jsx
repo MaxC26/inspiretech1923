@@ -8,13 +8,14 @@ const TrabajaConNosotros = () => {
           <div className='md:w-1/2 order-2 md:order-1'>
             <div data-aos='fade-down'>
               <h2 className='text-3xl md:text-4xl font-bold mb-6 text-white'>
-                ¿Por que trabajar con nostros?
+                ¿Por qué trabajar con nosotros?
               </h2>
               <p className='text-gray-300 mb-6'>
-                Nos enfocamos en comprender las necesidades de cada cliente para ofrecer
-                soluciones escalables que mejoren su competitividad. Nuestro compromiso es
-                hacerlo bien desde el primer intento, acompañando a nuestros clientes en
-                cada paso, desde la consultoría hasta el soporte continuo.
+                En <span className='text-teal-400 font-semibold'>InspireTech1923</span>,
+                entendemos que cada organización enfrenta desafíos únicos. Combinamos
+                experiencia, innovación y flexibilidad para ofrecer soluciones alineadas
+                con tus objetivos de negocio, construyendo relaciones de confianza y
+                generando valor sostenible.
               </p>
             </div>
             <div className='grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8'>
@@ -22,27 +23,36 @@ const TrabajaConNosotros = () => {
                 className='bg-gray-900 p-4 rounded-lg border border-teal-500/20 border-card transform hover:scale-105 transition-all duration-300 hover:shadow-teal-900/20 shadow-lg hover:border-teal-500/50'
                 data-aos='fade-up'
               >
-                <h3 className='font-semibold text-teal-400 mb-2'>Consultorías</h3>
+                <h3 className='font-semibold text-teal-400 mb-2'>
+                  Enfoque en Resultados
+                </h3>
                 <p className='text-gray-400 text-sm'>
-                  Optimizamos procesos y ayudamos a tomar decisiones estratégicas.
+                  Orientamos nuestras soluciones a generar valor, mejorar la eficiencia y
+                  contribuir al crecimiento de tu organización.
                 </p>
               </div>
               <div
                 className='bg-gray-900 p-4 rounded-lg border border-teal-500/20 border-card transform hover:scale-105 transition-all duration-300 hover:shadow-teal-900/20 shadow-lg hover:border-teal-500/50'
                 data-aos='fade-up'
               >
-                <h3 className='font-semibold text-teal-400 mb-2'>Desarrollo de Apps</h3>
+                <h3 className='font-semibold text-teal-400 mb-2'>
+                  Experiencia y Especialización
+                </h3>
                 <p className='text-gray-400 text-sm'>
-                  Creamos plataformas digitales a medida para mejorar la productividad.
+                  Combinamos conocimiento empresarial, experiencia tecnológica y talento
+                  especializado para abordar desafíos complejos.
                 </p>
               </div>
               <div
                 className='bg-gray-900 p-4 rounded-lg border border-teal-500/20 border-card transform hover:scale-105 transition-all duration-300 hover:shadow-teal-900/20 shadow-lg hover:border-teal-500/50'
                 data-aos='fade-up'
               >
-                <h3 className='font-semibold text-teal-400 mb-2'>Soporte Técnico</h3>
+                <h3 className='font-semibold text-teal-400 mb-2'>
+                  Flexibilidad y Adaptabilidad
+                </h3>
                 <p className='text-gray-400 text-sm'>
-                  Brindamos soporte especializado para el funcionamiento óptimo.
+                  Ofrecemos soluciones personalizadas y escalables que evolucionan con las
+                  necesidades de tu negocio.
                 </p>
               </div>
 
@@ -51,10 +61,11 @@ const TrabajaConNosotros = () => {
                 data-aos='fade-up'
               >
                 <h3 className='font-semibold text-teal-400 mb-2'>
-                  Outsourcing & Headhunting
+                  Compromiso y Confianza
                 </h3>
                 <p className='text-gray-400 text-sm'>
-                  Encontramos el talento que tu empresa necesita.
+                  Construimos relaciones de largo plazo basadas en la transparencia, la
+                  responsabilidad y el acompañamiento continuo.
                 </p>
               </div>
             </div>
