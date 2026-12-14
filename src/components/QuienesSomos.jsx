@@ -21,15 +21,18 @@ const QuienesSomos = () => {
             </h2>
             <p className='text-gray-300 mb-6'>
               En <span className='text-teal-400 font-semibold'>InspireTech1923</span>,
-              somos un equipo de expertos apasionados por la innovación tecnológica,
-              especializados en tres áreas clave: consultoría, desarrollo de aplicaciones
-              y soporte técnico.
+              somos un equipo de profesionales comprometidos con la innovación y el
+              crecimiento empresarial. Combinamos experiencia estratégica, capacidades
+              tecnológicas y talento especializado para ofrecer soluciones integrales que
+              respondan a los desafíos de cada organización.
             </p>
             <p className='text-gray-400 mb-8'>
-              Nuestra misión es impulsar la transformación digital de empresas de todos
-              los tamaños, ofreciendo soluciones tecnológicas personalizadas que optimizan
-              procesos y aumentan la competitividad en un entorno digital en constante
-              evolución.
+              Nuestra misión es impulsar la evolución y competitividad de las empresas
+              mediante servicios de consultoría estratégica y tecnológica, desarrollo de
+              software, gestión de TI y soluciones de outsourcing y headhunting. Buscamos
+              construir relaciones de largo plazo, generando valor sostenible y
+              acompañando a nuestros clientes en el cumplimiento de sus objetivos de
+              negocio.
             </p>
             <a
               href='#equipo'

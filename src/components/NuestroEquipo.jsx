@@ -10,10 +10,10 @@ const NuestroEquipo = () => {
             Nuestro Equipo
           </h2>
           <p className='text-gray-300 max-w-3xl mx-auto'>
-            Contamos con un equipo altamente experimentado, con años de trayectoria en el
-            mercado, y nos hemos especializado en las tecnologías más avanzadas para
-            ofrecer soluciones innovadoras y de alto valor, adaptadas a las necesidades
-            específicas de cada cliente.
+            Contamos con un equipo multidisciplinario que combina experiencia empresarial,
+            conocimiento tecnológico y capacidades especializadas en gestión de talento.
+            Trabajamos de manera colaborativa para ofrecer soluciones innovadoras,
+            eficientes y alineadas con los objetivos de cada cliente.
           </p>
         </div>
         <div className='flex flex-col md:flex-row items-center gap-8'>
@@ -34,10 +34,11 @@ const NuestroEquipo = () => {
               >
                 <Users className='h-10 w-10 text-teal-400 mb-4' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
-                  Equipo Multidisciplinario
+                  Experiencia Multidisciplinaria
                 </h3>
                 <p className='text-gray-400'>
-                  Ingenieros, diseñadores y especialistas en tecnología trabajando juntos.
+                  Profesionales con experiencia en estrategia empresarial, tecnología,
+                  gestión de procesos y desarrollo organizacional.
                 </p>
               </div>
               <div
@@ -46,10 +47,11 @@ const NuestroEquipo = () => {
               >
                 <Code className='h-10 w-10 text-teal-400 mb-4' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
-                  Desarrolladores Senior
+                  Especialización Tecnológica
                 </h3>
                 <p className='text-gray-400'>
-                  Profesionales con experiencia en las tecnologías más recientes.
+                  Especialistas en desarrollo de software, arquitectura de soluciones,
+                  infraestructura, integraciones y transformación digital.
                 </p>
               </div>
               <div
@@ -58,10 +60,11 @@ const NuestroEquipo = () => {
               >
                 <Server className='h-10 w-10 text-teal-400 mb-4' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
-                  Infraestructura Sólida
+                  Gestión y Desarrollo de Talento
                 </h3>
                 <p className='text-gray-400'>
-                  Arquitectos de sistemas y especialistas en redes y seguridad.
+                  Profesionales especializados en identificación, evaluación y selección
+                  de talento para diferentes industrias y niveles organizacionales.
                 </p>
               </div>
               <div
@@ -70,10 +73,11 @@ const NuestroEquipo = () => {
               >
                 <HeartHandshake className='h-10 w-10 text-teal-400 mb-4' />
                 <h3 className='font-semibold text-white text-lg mb-2'>
-                  Atención Personalizada
+                  Compromiso con el Cliente
                 </h3>
                 <p className='text-gray-400'>
-                  Cada cliente cuenta con un equipo dedicado a sus necesidades.
+                  Trabajamos como una extensión de tu organización, ofreciendo atención
+                  personalizada, acompañamiento continuo y orientación a resultados.
                 </p>
               </div>
             </div>
